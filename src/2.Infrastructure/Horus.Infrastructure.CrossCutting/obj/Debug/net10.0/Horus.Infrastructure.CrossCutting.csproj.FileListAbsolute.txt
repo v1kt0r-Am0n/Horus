@@ -1,0 +1,17 @@
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\bin\Debug\net10.0\Horus.Infrastructure.CrossCutting.deps.json
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\bin\Debug\net10.0\Horus.Infrastructure.CrossCutting.dll
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\bin\Debug\net10.0\Horus.Infrastructure.CrossCutting.pdb
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\bin\Debug\net10.0\Horus.Application.dll
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\bin\Debug\net10.0\Horus.Domain.dll
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\bin\Debug\net10.0\Horus.Application.pdb
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\bin\Debug\net10.0\Horus.Domain.pdb
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\obj\Debug\net10.0\Horus.Infrastructure.CrossCutting.csproj.AssemblyReference.cache
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\obj\Debug\net10.0\Horus.Infrastructure.CrossCutting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\obj\Debug\net10.0\Horus.Infrastructure.CrossCutting.AssemblyInfoInputs.cache
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\obj\Debug\net10.0\Horus.Infrastructure.CrossCutting.AssemblyInfo.cs
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\obj\Debug\net10.0\Horus.Infrastructure.CrossCutting.csproj.CoreCompileInputs.cache
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\obj\Debug\net10.0\Horus.In.6257A258.Up2Date
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\obj\Debug\net10.0\Horus.Infrastructure.CrossCutting.dll
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\obj\Debug\net10.0\refint\Horus.Infrastructure.CrossCutting.dll
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\obj\Debug\net10.0\Horus.Infrastructure.CrossCutting.pdb
+C:\Users\VictorM\Downloads\Source\src\2.Infrastructure\Horus.Infrastructure.CrossCutting\obj\Debug\net10.0\ref\Horus.Infrastructure.CrossCutting.dll

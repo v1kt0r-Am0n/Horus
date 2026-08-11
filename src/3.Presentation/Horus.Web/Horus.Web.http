@@ -1,0 +1,6 @@
+@Horus.Web_HostAddress = http://localhost:5120
+
+GET {{Horus.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,15 @@
+C:\Users\VictorM\Downloads\Source\src\1.Core\Horus.Application\bin\Debug\net10.0\Horus.Application.deps.json
+C:\Users\VictorM\Downloads\Source\src\1.Core\Horus.Application\bin\Debug\net10.0\Horus.Application.dll
+C:\Users\VictorM\Downloads\Source\src\1.Core\Horus.Application\bin\Debug\net10.0\Horus.Application.pdb
+C:\Users\VictorM\Downloads\Source\src\1.Core\Horus.Application\bin\Debug\net10.0\Horus.Domain.dll
+C:\Users\VictorM\Downloads\Source\src\1.Core\Horus.Application\bin\Debug\net10.0\Horus.Domain.pdb
+C:\Users\VictorM\Downloads\Source\src\1.Core\Horus.Application\obj\Debug\net10.0\Horus.Application.csproj.AssemblyReference.cache
+C:\Users\VictorM\Downloads\Source\src\1.Core\Horus.Application\obj\Debug\net10.0\Horus.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VictorM\Downloads\Source\src\1.Core\Horus.Application\obj\Debug\net10.0\Horus.Application.AssemblyInfoInputs.cache
+C:\Users\VictorM\Downloads\Source\src\1.Core\Horus.Application\obj\Debug\net10.0\Horus.Application.AssemblyInfo.cs
+C:\Users\VictorM\Downloads\Source\src\1.Core\Horus.Application\obj\Debug\net10.0\Horus.Application.csproj.CoreCompileInputs.cache
+C:\Users\VictorM\Downloads\Source\src\1.Core\Horus.Application\obj\Debug\net10.0\Horus.Ap.23721CE8.Up2Date
+C:\Users\VictorM\Downloads\Source\src\1.Core\Horus.Application\obj\Debug\net10.0\Horus.Application.dll
+C:\Users\VictorM\Downloads\Source\src\1.Core\Horus.Application\obj\Debug\net10.0\refint\Horus.Application.dll
+C:\Users\VictorM\Downloads\Source\src\1.Core\Horus.Application\obj\Debug\net10.0\Horus.Application.pdb
+C:\Users\VictorM\Downloads\Source\src\1.Core\Horus.Application\obj\Debug\net10.0\ref\Horus.Application.dll

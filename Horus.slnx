@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/1.Core/">
+    <Project Path="src/1.Core/Horus.Application/Horus.Application.csproj" />
+    <Project Path="src/1.Core/Horus.Domain/Horus.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/2.Infrastructure/">
+    <Project Path="src/2.Infrastructure/Horus.Infrastructure.CrossCutting/Horus.Infrastructure.CrossCutting.csproj" />
+    <Project Path="src/2.Infrastructure/Horus.Infrastructure.Persistence/Horus.Infrastructure.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/src/3.Presentation/">
+    <Project Path="src/3.Presentation/Horus.Console/Horus.Console.csproj" />
+    <Project Path="src/3.Presentation/Horus.Web/Horus.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Horus.Application.UnitTests/Horus.Application.UnitTests.csproj" />
+    <Project Path="tests/Horus.Domain.UnitTests/Horus.Domain.UnitTests.csproj" />
+    <Project Path="tests/Horus.Infrastructure.IntegrationTests/Horus.Infrastructure.IntegrationTests.csproj" />
+    <Project Path="tests/Horus.Web.IntegrationTests/Horus.Web.IntegrationTests.csproj" />
+  </Folder>
+</Solution>
