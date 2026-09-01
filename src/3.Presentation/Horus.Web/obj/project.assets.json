@@ -2,10 +2,10 @@
   "version": 4,
   "targets": {
     "net10.0": {
-      "Microsoft.AspNetCore.OpenApi/10.0.10": {
+      "Microsoft.AspNetCore.OpenApi/10.0.11": {
         "type": "package",
         "dependencies": {
-          "Microsoft.OpenApi": "2.0.0"
+          "Microsoft.OpenApi": "[2.7.5, 3.0.0)"
         },
         "compile": {
           "lib/net10.0/Microsoft.AspNetCore.OpenApi.dll": {
@@ -24,7 +24,7 @@
           "build/Microsoft.AspNetCore.OpenApi.targets": {}
         }
       },
-      "Microsoft.OpenApi/2.0.0": {
+      "Microsoft.OpenApi/2.7.5": {
         "type": "package",
         "compile": {
           "lib/net8.0/Microsoft.OpenApi.dll": {
@@ -89,10 +89,10 @@
     }
   },
   "libraries": {
-    "Microsoft.AspNetCore.OpenApi/10.0.10": {
-      "sha512": "d4Atx9IHq7JgX0F/h7Db+m9zAUzC+cKdI9k+OWnnyQIOUQtfvjIEuhvbjPigVMkAmPUgCbJ8Yp6M9ghUqHtJSQ==",
+    "Microsoft.AspNetCore.OpenApi/10.0.11": {
+      "sha512": "R/1EATnPLU+gRfB6lwVkMcymmyAY5ppBBdRN/5lhNEiT3xP1sWccuSFkU/f1lQvN/WgRq5Vn8AhCdE3fqgsL/w==",
       "type": "package",
-      "path": "microsoft.aspnetcore.openapi/10.0.10",
+      "path": "microsoft.aspnetcore.openapi/10.0.11",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -103,14 +103,14 @@
         "build/Microsoft.AspNetCore.OpenApi.targets",
         "lib/net10.0/Microsoft.AspNetCore.OpenApi.dll",
         "lib/net10.0/Microsoft.AspNetCore.OpenApi.xml",
-        "microsoft.aspnetcore.openapi.10.0.10.nupkg.sha512",
+        "microsoft.aspnetcore.openapi.10.0.11.nupkg.sha512",
         "microsoft.aspnetcore.openapi.nuspec"
       ]
     },
-    "Microsoft.OpenApi/2.0.0": {
-      "sha512": "GGYLfzV/G/ct80OZ45JxnWP7NvMX1BCugn/lX7TH5o0lcVaviavsLMTxmFV2AybXWjbi3h6FF1vgZiTK6PXndw==",
+    "Microsoft.OpenApi/2.7.5": {
+      "sha512": "0FA67RSnRM4tcBKqiqVu/HPdZ9+QOKbmeRjxRUGTCjPU4C0bmUhd97Dso7Yild5P7nOV6GxJ2xrK0Kv/O9xp0w==",
       "type": "package",
-      "path": "microsoft.openapi/2.0.0",
+      "path": "microsoft.openapi/2.7.5",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -121,7 +121,7 @@
         "lib/netstandard2.0/Microsoft.OpenApi.dll",
         "lib/netstandard2.0/Microsoft.OpenApi.pdb",
         "lib/netstandard2.0/Microsoft.OpenApi.xml",
-        "microsoft.openapi.2.0.0.nupkg.sha512",
+        "microsoft.openapi.2.7.5.nupkg.sha512",
         "microsoft.openapi.nuspec"
       ]
     },
@@ -151,7 +151,7 @@
       "Horus.Application >= 1.0.0",
       "Horus.Infrastructure.CrossCutting >= 1.0.0",
       "Horus.Infrastructure.Persistence >= 1.0.0",
-      "Microsoft.AspNetCore.OpenApi >= 10.0.10"
+      "Microsoft.AspNetCore.OpenApi >= 10.0.11"
     ]
   },
   "packageFolders": {
@@ -161,11 +161,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\VictorM\\Downloads\\Source\\src\\3.Presentation\\Horus.Web\\Horus.Web.csproj",
+      "projectUniqueName": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\3.Presentation\\Horus.Web\\Horus.Web.csproj",
       "projectName": "Horus.Web",
-      "projectPath": "C:\\Users\\VictorM\\Downloads\\Source\\src\\3.Presentation\\Horus.Web\\Horus.Web.csproj",
+      "projectPath": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\3.Presentation\\Horus.Web\\Horus.Web.csproj",
       "packagesPath": "C:\\Users\\VictorM\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\VictorM\\Downloads\\Source\\src\\3.Presentation\\Horus.Web\\obj\\",
+      "outputPath": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\3.Presentation\\Horus.Web\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -187,14 +187,14 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\VictorM\\Downloads\\Source\\src\\1.Core\\Horus.Application\\Horus.Application.csproj": {
-              "projectPath": "C:\\Users\\VictorM\\Downloads\\Source\\src\\1.Core\\Horus.Application\\Horus.Application.csproj"
+            "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\1.Core\\Horus.Application\\Horus.Application.csproj": {
+              "projectPath": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\1.Core\\Horus.Application\\Horus.Application.csproj"
             },
-            "C:\\Users\\VictorM\\Downloads\\Source\\src\\2.Infrastructure\\Horus.Infrastructure.CrossCutting\\Horus.Infrastructure.CrossCutting.csproj": {
-              "projectPath": "C:\\Users\\VictorM\\Downloads\\Source\\src\\2.Infrastructure\\Horus.Infrastructure.CrossCutting\\Horus.Infrastructure.CrossCutting.csproj"
+            "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\2.Infrastructure\\Horus.Infrastructure.CrossCutting\\Horus.Infrastructure.CrossCutting.csproj": {
+              "projectPath": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\2.Infrastructure\\Horus.Infrastructure.CrossCutting\\Horus.Infrastructure.CrossCutting.csproj"
             },
-            "C:\\Users\\VictorM\\Downloads\\Source\\src\\2.Infrastructure\\Horus.Infrastructure.Persistence\\Horus.Infrastructure.Persistence.csproj": {
-              "projectPath": "C:\\Users\\VictorM\\Downloads\\Source\\src\\2.Infrastructure\\Horus.Infrastructure.Persistence\\Horus.Infrastructure.Persistence.csproj"
+            "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\2.Infrastructure\\Horus.Infrastructure.Persistence\\Horus.Infrastructure.Persistence.csproj": {
+              "projectPath": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\2.Infrastructure\\Horus.Infrastructure.Persistence\\Horus.Infrastructure.Persistence.csproj"
             }
           }
         }
@@ -209,7 +209,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.300"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net10.0": {
@@ -218,7 +218,7 @@
         "dependencies": {
           "Microsoft.AspNetCore.OpenApi": {
             "target": "Package",
-            "version": "[10.0.10, )"
+            "version": "[10.0.11, )"
           }
         },
         "imports": [
@@ -240,7 +240,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
@@ -657,17 +657,5 @@
         }
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1903",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "El paquete \"Microsoft.OpenApi\" 2.0.0 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
-      "libraryId": "Microsoft.OpenApi",
-      "targetGraphs": [
-        "net10.0"
-      ]
-    }
-  ]
+  }
 }

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\VictorM\\Downloads\\Source\\tests\\Horus.Domain.UnitTests\\Horus.Domain.UnitTests.csproj": {}
+    "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\tests\\Horus.Domain.UnitTests\\Horus.Domain.UnitTests.csproj": {}
   },
   "projects": {
-    "C:\\Users\\VictorM\\Downloads\\Source\\src\\1.Core\\Horus.Domain\\Horus.Domain.csproj": {
+    "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\1.Core\\Horus.Domain\\Horus.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\VictorM\\Downloads\\Source\\src\\1.Core\\Horus.Domain\\Horus.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\1.Core\\Horus.Domain\\Horus.Domain.csproj",
         "projectName": "Horus.Domain",
-        "projectPath": "C:\\Users\\VictorM\\Downloads\\Source\\src\\1.Core\\Horus.Domain\\Horus.Domain.csproj",
+        "projectPath": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\1.Core\\Horus.Domain\\Horus.Domain.csproj",
         "packagesPath": "C:\\Users\\VictorM\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\VictorM\\Downloads\\Source\\src\\1.Core\\Horus.Domain\\obj\\",
+        "outputPath": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\1.Core\\Horus.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -45,7 +45,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -67,7 +67,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -345,14 +345,14 @@
         }
       }
     },
-    "C:\\Users\\VictorM\\Downloads\\Source\\tests\\Horus.Domain.UnitTests\\Horus.Domain.UnitTests.csproj": {
+    "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\tests\\Horus.Domain.UnitTests\\Horus.Domain.UnitTests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\VictorM\\Downloads\\Source\\tests\\Horus.Domain.UnitTests\\Horus.Domain.UnitTests.csproj",
+        "projectUniqueName": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\tests\\Horus.Domain.UnitTests\\Horus.Domain.UnitTests.csproj",
         "projectName": "Horus.Domain.UnitTests",
-        "projectPath": "C:\\Users\\VictorM\\Downloads\\Source\\tests\\Horus.Domain.UnitTests\\Horus.Domain.UnitTests.csproj",
+        "projectPath": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\tests\\Horus.Domain.UnitTests\\Horus.Domain.UnitTests.csproj",
         "packagesPath": "C:\\Users\\VictorM\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\VictorM\\Downloads\\Source\\tests\\Horus.Domain.UnitTests\\obj\\",
+        "outputPath": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\tests\\Horus.Domain.UnitTests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -374,8 +374,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\VictorM\\Downloads\\Source\\src\\1.Core\\Horus.Domain\\Horus.Domain.csproj": {
-                "projectPath": "C:\\Users\\VictorM\\Downloads\\Source\\src\\1.Core\\Horus.Domain\\Horus.Domain.csproj"
+              "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\1.Core\\Horus.Domain\\Horus.Domain.csproj": {
+                "projectPath": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\1.Core\\Horus.Domain\\Horus.Domain.csproj"
               }
             }
           }
@@ -390,7 +390,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -399,7 +399,7 @@
           "dependencies": {
             "Microsoft.NET.Test.Sdk": {
               "target": "Package",
-              "version": "[18.8.1, )"
+              "version": "[18.9.0, )"
             },
             "coverlet.collector": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
@@ -415,7 +415,7 @@
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
               "target": "Package",
-              "version": "[3.1.5, )"
+              "version": "[4.0.0, )"
             }
           },
           "imports": [
@@ -434,7 +434,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

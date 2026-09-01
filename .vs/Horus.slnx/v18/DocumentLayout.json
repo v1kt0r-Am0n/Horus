@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E112D42-07E8-23D7-07BA-96179756110C}|src\\2.Infrastructure\\Horus.Infrastructure.Persistence\\Horus.Infrastructure.Persistence.csproj|c:\\users\\victorm\\downloads\\source\\horus\\src\\2.infrastructure\\horus.infrastructure.persistence\\horus.infrastructure.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7E112D42-07E8-23D7-07BA-96179756110C}|src\\2.Infrastructure\\Horus.Infrastructure.Persistence\\Horus.Infrastructure.Persistence.csproj|solutionrelative:src\\2.infrastructure\\horus.infrastructure.persistence\\horus.infrastructure.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44CD3785-AC06-80FC-5EEB-264E57F6385D}|src\\1.Core\\Horus.Domain\\Horus.Domain.csproj|c:\\users\\victorm\\downloads\\source\\horus\\src\\1.core\\horus.domain\\horus.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{44CD3785-AC06-80FC-5EEB-264E57F6385D}|src\\1.Core\\Horus.Domain\\Horus.Domain.csproj|solutionrelative:src\\1.core\\horus.domain\\horus.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D196819-D13D-9825-617D-C0FFB5B6C107}|src\\1.Core\\Horus.Application\\Horus.Application.csproj|c:\\users\\victorm\\downloads\\source\\horus\\src\\1.core\\horus.application\\horus.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1D196819-D13D-9825-617D-C0FFB5B6C107}|src\\1.Core\\Horus.Application\\Horus.Application.csproj|solutionrelative:src\\1.core\\horus.application\\horus.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B3CF4C9-642F-F87A-3A01-B3817713DAA1}|src\\2.Infrastructure\\Horus.Infrastructure.CrossCutting\\Horus.Infrastructure.CrossCutting.csproj|c:\\users\\victorm\\downloads\\source\\horus\\src\\2.infrastructure\\horus.infrastructure.crosscutting\\horus.infrastructure.crosscutting.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7B3CF4C9-642F-F87A-3A01-B3817713DAA1}|src\\2.Infrastructure\\Horus.Infrastructure.CrossCutting\\Horus.Infrastructure.CrossCutting.csproj|solutionrelative:src\\2.infrastructure\\horus.infrastructure.crosscutting\\horus.infrastructure.crosscutting.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Horus.Infrastructure.Persistence",
+              "DocumentMoniker": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\2.Infrastructure\\Horus.Infrastructure.Persistence\\Horus.Infrastructure.Persistence.csproj",
+              "RelativeDocumentMoniker": "src\\2.Infrastructure\\Horus.Infrastructure.Persistence\\Horus.Infrastructure.Persistence.csproj",
+              "ToolTip": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\2.Infrastructure\\Horus.Infrastructure.Persistence\\Horus.Infrastructure.Persistence.csproj*",
+              "RelativeToolTip": "src\\2.Infrastructure\\Horus.Infrastructure.Persistence\\Horus.Infrastructure.Persistence.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-31T15:01:54.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Horus.Domain",
+              "DocumentMoniker": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\1.Core\\Horus.Domain\\Horus.Domain.csproj",
+              "RelativeDocumentMoniker": "src\\1.Core\\Horus.Domain\\Horus.Domain.csproj",
+              "ToolTip": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\1.Core\\Horus.Domain\\Horus.Domain.csproj*",
+              "RelativeToolTip": "src\\1.Core\\Horus.Domain\\Horus.Domain.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-31T15:01:17.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Horus.Application",
+              "DocumentMoniker": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\1.Core\\Horus.Application\\Horus.Application.csproj",
+              "RelativeDocumentMoniker": "src\\1.Core\\Horus.Application\\Horus.Application.csproj",
+              "ToolTip": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\1.Core\\Horus.Application\\Horus.Application.csproj*",
+              "RelativeToolTip": "src\\1.Core\\Horus.Application\\Horus.Application.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-31T15:00:35.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Horus.Infrastructure.CrossCutting",
+              "DocumentMoniker": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\2.Infrastructure\\Horus.Infrastructure.CrossCutting\\Horus.Infrastructure.CrossCutting.csproj",
+              "RelativeDocumentMoniker": "src\\2.Infrastructure\\Horus.Infrastructure.CrossCutting\\Horus.Infrastructure.CrossCutting.csproj",
+              "ToolTip": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\2.Infrastructure\\Horus.Infrastructure.CrossCutting\\Horus.Infrastructure.CrossCutting.csproj*",
+              "RelativeToolTip": "src\\2.Infrastructure\\Horus.Infrastructure.CrossCutting\\Horus.Infrastructure.CrossCutting.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-31T14:57:13.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

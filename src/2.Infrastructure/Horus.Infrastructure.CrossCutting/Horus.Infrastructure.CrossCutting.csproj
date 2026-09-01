@@ -4,6 +4,13 @@
     <ProjectReference Include="..\..\1.Core\Horus.Application\Horus.Application.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Cryptography\" />
+    <Folder Include="Logging\" />
+    <Folder Include="Security\" />
+    <Folder Include="Services\" />
+  </ItemGroup>
+
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>

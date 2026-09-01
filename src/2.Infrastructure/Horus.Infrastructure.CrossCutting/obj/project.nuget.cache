@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "kIJDwJJtoqY=",
+  "dgSpecHash": "yeLW5wOBCHg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\VictorM\\Downloads\\Source\\src\\2.Infrastructure\\Horus.Infrastructure.CrossCutting\\Horus.Infrastructure.CrossCutting.csproj",
+  "projectFilePath": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\src\\2.Infrastructure\\Horus.Infrastructure.CrossCutting\\Horus.Infrastructure.CrossCutting.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

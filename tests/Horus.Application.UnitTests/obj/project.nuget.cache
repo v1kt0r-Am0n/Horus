@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "dgSpecHash": "PrlQbJsacIM=",
+  "dgSpecHash": "kH6WlKOtdfE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\VictorM\\Downloads\\Source\\tests\\Horus.Application.UnitTests\\Horus.Application.UnitTests.csproj",
+  "projectFilePath": "C:\\Users\\VictorM\\Downloads\\Source\\Horus\\tests\\Horus.Application.UnitTests\\Horus.Application.UnitTests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\VictorM\\.nuget\\packages\\coverlet.collector\\10.0.1\\coverlet.collector.10.0.1.nupkg.sha512",
-    "C:\\Users\\VictorM\\.nuget\\packages\\microsoft.codecoverage\\18.8.1\\microsoft.codecoverage.18.8.1.nupkg.sha512",
-    "C:\\Users\\VictorM\\.nuget\\packages\\microsoft.net.test.sdk\\18.8.1\\microsoft.net.test.sdk.18.8.1.nupkg.sha512",
-    "C:\\Users\\VictorM\\.nuget\\packages\\microsoft.testplatform.objectmodel\\18.8.1\\microsoft.testplatform.objectmodel.18.8.1.nupkg.sha512",
-    "C:\\Users\\VictorM\\.nuget\\packages\\microsoft.testplatform.testhost\\18.8.1\\microsoft.testplatform.testhost.18.8.1.nupkg.sha512",
+    "C:\\Users\\VictorM\\.nuget\\packages\\microsoft.codecoverage\\18.9.0\\microsoft.codecoverage.18.9.0.nupkg.sha512",
+    "C:\\Users\\VictorM\\.nuget\\packages\\microsoft.net.test.sdk\\18.9.0\\microsoft.net.test.sdk.18.9.0.nupkg.sha512",
+    "C:\\Users\\VictorM\\.nuget\\packages\\microsoft.testplatform.objectmodel\\18.9.0\\microsoft.testplatform.objectmodel.18.9.0.nupkg.sha512",
+    "C:\\Users\\VictorM\\.nuget\\packages\\microsoft.testplatform.testhost\\18.9.0\\microsoft.testplatform.testhost.18.9.0.nupkg.sha512",
     "C:\\Users\\VictorM\\.nuget\\packages\\xunit\\2.9.3\\xunit.2.9.3.nupkg.sha512",
     "C:\\Users\\VictorM\\.nuget\\packages\\xunit.abstractions\\2.0.3\\xunit.abstractions.2.0.3.nupkg.sha512",
     "C:\\Users\\VictorM\\.nuget\\packages\\xunit.analyzers\\1.18.0\\xunit.analyzers.1.18.0.nupkg.sha512",
@@ -16,7 +16,7 @@
     "C:\\Users\\VictorM\\.nuget\\packages\\xunit.core\\2.9.3\\xunit.core.2.9.3.nupkg.sha512",
     "C:\\Users\\VictorM\\.nuget\\packages\\xunit.extensibility.core\\2.9.3\\xunit.extensibility.core.2.9.3.nupkg.sha512",
     "C:\\Users\\VictorM\\.nuget\\packages\\xunit.extensibility.execution\\2.9.3\\xunit.extensibility.execution.2.9.3.nupkg.sha512",
-    "C:\\Users\\VictorM\\.nuget\\packages\\xunit.runner.visualstudio\\3.1.5\\xunit.runner.visualstudio.3.1.5.nupkg.sha512"
+    "C:\\Users\\VictorM\\.nuget\\packages\\xunit.runner.visualstudio\\4.0.0\\xunit.runner.visualstudio.4.0.0.nupkg.sha512"
   ],
   "logs": []
 }
